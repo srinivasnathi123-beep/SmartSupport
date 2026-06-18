@@ -1,0 +1,119 @@
+{
+  "accounts": {
+    "acme_corp": {
+      "account": {
+        "account_tier": "enterprise",
+        "arr": 120000,
+        "sla_threshold_hours": 4,
+        "sla_terms": "4 hour response SLA",
+        "csm_name": "Riya Shah",
+        "csm_email": "riya.shah@example.com",
+        "callback_number": "+1-555-0101"
+      },
+      "open_incidents": [
+        {"incident_id": "OPN-101", "title": "API latency", "severity": "p3", "status": "open"},
+        {"incident_id": "OPN-102", "title": "Webhook retries", "severity": "p3", "status": "open"}
+      ],
+      "ticket_history": [
+        {
+          "ticket_id": "INC0000901",
+          "product_area": "api",
+          "problem": "Customer saw HTTP 429 rate limit errors during high volume sync.",
+          "resolution": "raised burst configuration and added exponential backoff",
+          "resolution_time_hours": 2.5,
+          "resolution_type": "configuration_change",
+          "resolution_date": "2026-03-15"
+        }
+      ]
+    },
+    "meridian_logistics": {
+      "account": {
+        "account_tier": "enterprise",
+        "arr": 240000,
+        "sla_threshold_hours": 2,
+        "sla_terms": "2 hour response SLA",
+        "csm_name": "Mateo Ruiz",
+        "csm_email": "mateo.ruiz@example.com",
+        "callback_number": "+1-555-0102"
+      },
+      "open_incidents": [
+        {"incident_id": "OPN-201", "title": "Dispatch latency", "severity": "p2", "status": "open"},
+        {"incident_id": "OPN-202", "title": "Route sync delay", "severity": "p3", "status": "open"},
+        {"incident_id": "OPN-203", "title": "Driver app retry loop", "severity": "p3", "status": "open"}
+      ],
+      "ticket_history": [
+        {
+          "ticket_id": "INC0000802",
+          "product_area": "dispatch",
+          "problem": "Dispatch outage after nightly maintenance window.",
+          "resolution": "escalated to platform team and enabled scheduler safety flag",
+          "resolution_time_hours": 11,
+          "resolution_type": "escalation",
+          "resolution_date": "2026-02-20"
+        }
+      ]
+    },
+    "fintech_client_a": {
+      "account": {
+        "account_tier": "mid",
+        "arr": 45000,
+        "sla_threshold_hours": 8,
+        "sla_terms": "8 hour response SLA",
+        "csm_name": "Nora Patel",
+        "csm_email": "nora.patel@example.com",
+        "callback_number": "+1-555-0103"
+      },
+      "open_incidents": [
+        {"incident_id": "OPN-301", "title": "OAuth refresh issue", "severity": "p3", "status": "open"}
+      ],
+      "ticket_history": [
+        {
+          "ticket_id": "INC0000703",
+          "product_area": "auth",
+          "problem": "OAuth token expiry caused failed nightly jobs.",
+          "resolution": "rotated credentials and enabled March token lifetime config flag",
+          "resolution_time_hours": 3,
+          "resolution_type": "configuration_change",
+          "resolution_date": "2026-03-22"
+        }
+      ]
+    },
+    "enterprise_platinum_client": {
+      "account": {
+        "account_tier": "enterprise_platinum",
+        "arr": 380000,
+        "sla_threshold_hours": 1,
+        "sla_terms": "1 hour platinum response SLA",
+        "csm_name": "Avery Chen",
+        "csm_email": "avery.chen@example.com",
+        "callback_number": "+1-555-0104"
+      },
+      "open_incidents": [
+        {"incident_id": "OPN-401", "title": "Recurring outage", "severity": "p1", "status": "open"},
+        {"incident_id": "OPN-402", "title": "Billing sync failure", "severity": "p2", "status": "open"},
+        {"incident_id": "OPN-403", "title": "Carrier retry backlog", "severity": "p2", "status": "open"},
+        {"incident_id": "OPN-404", "title": "Data export delay", "severity": "p3", "status": "open"}
+      ],
+      "ticket_history": [
+        {
+          "ticket_id": "INC0000601",
+          "product_area": "dispatch",
+          "problem": "Repeated production outage requiring executive attention.",
+          "resolution": "resolved by escalation",
+          "resolution_time_hours": 2,
+          "resolution_type": "escalation",
+          "resolution_date": "2026-01-10"
+        },
+        {
+          "ticket_id": "INC0000602",
+          "product_area": "api",
+          "problem": "API timeout cluster affected order ingestion.",
+          "resolution": "resolved by escalation",
+          "resolution_time_hours": 1.5,
+          "resolution_type": "escalation",
+          "resolution_date": "2026-04-18"
+        }
+      ]
+    }
+  }
+}

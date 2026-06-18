@@ -1,0 +1,64 @@
+{
+  "tickets": [
+    {
+      "ticket_id": "INC0001001",
+      "customer_id": "acme_corp",
+      "channel": "servicenow",
+      "body_text": "We are receiving HTTP 429 API rate limit errors during our morning sync. What should we change?",
+      "attachment_paths": [],
+      "audio_path": null,
+      "timestamp": "2026-06-16T09:00:00",
+      "session_count": 1
+    },
+    {
+      "ticket_id": "INC0001002",
+      "customer_id": "meridian_logistics",
+      "channel": "email",
+      "body_text": "P1 critical overnight dispatch outage. Drivers cannot receive routes and the deadline is time-critical.",
+      "attachment_paths": [],
+      "audio_path": "mock_data/audio/dispatch_outage.m4a",
+      "timestamp": "2026-06-16T02:15:00",
+      "session_count": 1
+    },
+    {
+      "ticket_id": "INC0001003",
+      "customer_id": "fintech_client_a",
+      "channel": "servicenow",
+      "body_text": "The same OAuth token issue is happening again. Nightly jobs fail after token expiry and we need the previous fix.",
+      "attachment_paths": [],
+      "audio_path": null,
+      "timestamp": "2026-06-16T10:30:00",
+      "session_count": 1
+    },
+    {
+      "ticket_id": "INC0001004",
+      "customer_id": "acme_corp",
+      "channel": "servicenow",
+      "body_text": "FedEx rating API is failing with carrier errors across all shipment creation calls. Is there an outage?",
+      "attachment_paths": [],
+      "audio_path": null,
+      "timestamp": "2026-06-16T11:45:00",
+      "session_count": 1
+    },
+    {
+      "ticket_id": "INC0001005",
+      "customer_id": "enterprise_platinum_client",
+      "channel": "servicenow",
+      "body_text": "Recurring API timeout incident. This is impacting order ingestion for a platinum account.",
+      "attachment_paths": [],
+      "audio_path": null,
+      "timestamp": "2026-06-16T12:00:00",
+      "session_count": 1
+    },
+    {
+      "ticket_id": "INC0001006",
+      "customer_id": "acme_corp",
+      "channel": "servicenow",
+      "body_text": "All of our Windows servers just went down with a blue screen of death pointing to csagent.sys. Is there a global CrowdStrike outage happening right now?",
+      "attachment_paths": [],
+      "audio_path": null,
+      "timestamp": "2026-06-17T10:00:00",
+      "session_count": 1
+    }
+  ]
+}
